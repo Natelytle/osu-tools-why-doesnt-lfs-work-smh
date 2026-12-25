@@ -33,7 +33,7 @@ namespace PerformanceCalculator.Profile
         public int? Ruleset { get; }
 
         [UsedImplicitly]
-        [Option(Template = "--new-weights", Description = "Also compute a soft-dedup total (BoBERT similarity) in addition to the plain local total, reading embeddings.parquet directly. Override the location with --embeddings or the BOBERT_RUN_DIR environment variable.")]
+        [Option(Template = "--new-weights", Description = "Also compute a similarity-nerfed total in addition to the live weights total.")]
         public bool NewWeights { get; }
 
         [UsedImplicitly]
