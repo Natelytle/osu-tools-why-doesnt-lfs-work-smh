@@ -203,7 +203,7 @@ namespace PerformanceCalculator.Profile
                             new Cell("mods"),
                             new Cell("live pp"),
                             new Cell("local pp"),
-                            new Cell("dedupe \u00d7"),
+                            new Cell("sim. nerf"),
                             new Cell("effective pp"),
                             new Cell("pp change"),
                             new Cell("position change"),
